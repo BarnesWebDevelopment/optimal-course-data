@@ -1,6 +1,18 @@
 {
   "lessons": [
     {
+      "title": "Marketing LinkedIn 2",
+      "camp": "Business Development",
+      "url": "https://www.optimallearningcenter.com/products/copilot-wealth-managers-and-teams/categories/2158549000/posts/2202356604"
+    },
+    {
+      "title": "Finding New Clients: Deep Research",
+      "camp": "Business Development",
+      "url": "https://www.optimallearningcenter.com/products/copilot-wealth-managers-and-teams/categories/2158549001/posts/2202357060"
+    }
+  ],
+  "previous_lessons": [
+    {
       "title": "When to use which capability",
       "camp": "Base Camp",
       "url": "https://www.optimallearningcenter.com/products/copilot-wealth-managers-and-teams/categories/2158548983/posts/2200788435"
@@ -19,23 +31,6 @@
       "title": "Build your Strategic Thinking Partner",
       "camp": "Business Development",
       "url": "https://www.optimallearningcenter.com/products/copilot-wealth-managers-and-teams/categories/2158549001/posts/2200768426"
-    }
-  ],
-  "previous_lessons": [
-    {
-      "title": "The AI Lie Detector",
-      "camp": "Backpack",
-      "url": "https://www.optimallearningcenter.com/products/copilot-wealth-managers-and-teams/categories/2158548988/posts/2198990247"
-    },
-    {
-      "title": "The Humanizer Prompt",
-      "camp": "Backpack",
-      "url": "https://www.optimallearningcenter.com/products/copilot-wealth-managers-and-teams/categories/2158548988/posts/2198989082"
-    },
-    {
-      "title": "Excel 2",
-      "camp": "Summit",
-      "url": "https://www.optimallearningcenter.com/products/copilot-wealth-managers-and-teams/categories/2158557072/posts/2199045605"
     }
   ]
 }
